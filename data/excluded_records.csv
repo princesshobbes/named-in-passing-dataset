@@ -1,0 +1,34 @@
+exclusion_id,record_type,venue,date,reason_category,reason
+X01,court filing,US court,2026-06,no delusional content,suicide case; the individual account describes no delusional content. Counted in the paper's secondary tally only.
+X02,court filing,US court,2025-11,no delusional content,suicide case; the individual account describes no delusional content. Counted in the paper's secondary tally only.
+X03,court filing,US court,2025-11,no delusional content,suicide case; the individual account describes no delusional content. Counted in the paper's secondary tally only.
+X04,court filing,US court,2026-10,third-party subject,the person whose beliefs are described is not a party and is described by an adverse party.
+X05,court filing,US court,,no delusional content,harm from medical advice; no delusional content described.
+X06,court filing,US court,,no delusional content,drug-related harm; no delusional content described.
+X07,court filing,N.D. Fla.,2026,third-party harm suit,"brought on behalf of people harmed by the person the filing describes, who is not the plaintiff. Excluded by rule."
+X08,court filing,N.D. Fla.,2026,third-party harm suit,"brought on behalf of people harmed by the person the filing describes, who is not the plaintiff. Excluded by rule."
+X09,court filing,N.D. Fla.,2026,third-party harm suit,"brought on behalf of people harmed by the person the filing describes, who is not the plaintiff. Excluded by rule."
+X10,court filing,N.D. Fla.,2026,third-party harm suit,"brought on behalf of people harmed by the person the filing describes, who is not the plaintiff. Excluded by rule."
+X11,court filing,N.D. Fla.,2026,third-party harm suit,"brought on behalf of people harmed by the person the filing describes, who is not the plaintiff. Excluded by rule. Screened by caption with the same batch; not read in full."
+X12,court filing,California state court,2025-12,third-party harm suit,estate of a person harmed by the person the filing describes. Excluded by rule; that person's own estate suit is coded.
+X13,court filing,N.D. Cal.,2026-04,third-party harm suit,"brought on behalf of people harmed by the person the filing describes, who is not the plaintiff. Excluded by rule."
+X14,court filing,N.D. Cal.,2026-04,third-party harm suit,"brought on behalf of people harmed by the person the filing describes, who is not the plaintiff. Excluded by rule."
+X15,court filing,N.D. Cal.,2026-04,third-party harm suit,"brought on behalf of people harmed by the person the filing describes, who is not the plaintiff. Excluded by rule."
+X16,court filing,N.D. Cal.,2026-04,third-party harm suit,"brought on behalf of people harmed by the person the filing describes, who is not the plaintiff. Excluded by rule."
+X17,court filing,N.D. Cal.,2026,third-party harm suit,"brought on behalf of people harmed by the person the filing describes, who is not the plaintiff. Excluded by rule."
+X18,court filing,D.D.C.,2025,not a chatbot-harm record,intellectual property claim; not coded.
+X19,court filing,N.D. Cal.,2026,no delusional content,data-handling and unjust enrichment claims; no delusional content described.
+X20,court filing,W.D. Mo.,2026,filed without counsel,complaint filed without counsel. Excluded by rule: coding a litigant's present claims about their own beliefs would require judging their current state of mind. Not read for content.
+X21,court filing,W.D. Pa.,2026,filed without counsel,complaint filed without counsel. Excluded by rule: coding a litigant's present claims about their own beliefs would require judging their current state of mind. Not read for content.
+X22,court filing,N.D. Cal.,2026,filed without counsel,complaint filed without counsel. Excluded by rule: coding a litigant's present claims about their own beliefs would require judging their current state of mind. Not read for content.
+X23,court filing,several federal districts,2026,filed without counsel,"complaint filed without counsel. Excluded by rule: coding a litigant's present claims about their own beliefs would require judging their current state of mind. Not read for content. One litigant, several filings."
+X24,news feature,Rolling Stone,2025-05,no fixed belief described,"one account within a coded feature: no fixed belief is described, and the person questions the belief himself."
+X25,news feature,Futurism,2025-05,rewrite,rewrite of a coded feature that adds nothing to it.
+X26,news feature,Futurism,2025-07,public figure speculation,a passage repeating secondhand talk about a public figure; no record of an episode from the person or a clinician.
+X27,news feature,Futurism,2025-06,conspiracy belief only,two passing mentions of conspiracy belief with no delusional content described.
+X28,first-person account,Substack,2026-10,not attributed to a chatbot,the author's own account does not attribute the episode to a chatbot.
+X29,first-person account,Substack,,not attributed to a chatbot,memoir that does not attribute an episode to a chatbot.
+X30,first-person account,Substack,,not an episode account,post about chatbot use for medical records; no episode described.
+X31,clinical case report,Medicine and Pharmacy Reports,2026,no delusional content,the chatbot's role concerns self-harm; no delusional content is attributed to it.
+X32,clinical case series,Journal of the American Academy of Child and Adolescent Psychiatry,2026,includes minors,aggregate youth series; no individual adult record.
+MINORS,various,not listed,,minor,6 records about minors were screened. They are not listed and contribute to totals only.
