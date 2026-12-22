@@ -1,7 +1,7 @@
 exclusion_id,record_type,venue,date,reason_category,reason
-X01,court filing,US court,2026-06,no delusional content,suicide case; the individual account describes no delusional content. Counted in the paper's secondary tally only.
-X02,court filing,US court,2025-11,no delusional content,suicide case; the individual account describes no delusional content. Counted in the paper's secondary tally only.
-X03,court filing,US court,2025-11,no delusional content,suicide case; the individual account describes no delusional content. Counted in the paper's secondary tally only.
+X01,court filing,US court,2026-06,no delusional content,suicide case; the individual account describes no delusional content.
+X02,court filing,US court,2025-11,no delusional content,suicide case; the individual account describes no delusional content.
+X03,court filing,US court,2025-11,no delusional content,suicide case; the individual account describes no delusional content.
 X04,court filing,US court,2026-10,third-party subject,the person whose beliefs are described is not a party and is described by an adverse party.
 X05,court filing,US court,,no delusional content,harm from medical advice; no delusional content described.
 X06,court filing,US court,,no delusional content,drug-related harm; no delusional content described.
@@ -31,4 +31,4 @@ X29,first-person account,Substack,,not attributed to a chatbot,memoir that does 
 X30,first-person account,Substack,,not an episode account,post about chatbot use for medical records; no episode described.
 X31,clinical case report,Medicine and Pharmacy Reports,2026,no delusional content,the chatbot's role concerns self-harm; no delusional content is attributed to it.
 X32,clinical case series,Journal of the American Academy of Child and Adolescent Psychiatry,2026,includes minors,aggregate youth series; no individual adult record.
-MINORS,various,not listed,,minor,6 records about minors were screened. They are not listed and contribute to totals only.
+MINORS,various,not listed,,minor,6 records about minors were screened. They are counted here and not listed.

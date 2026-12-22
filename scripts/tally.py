@@ -3,7 +3,7 @@ import os
 # Codes: P = named as preceding or during the episode; B = named as history or
 # background (before the period of use, not current); C = named only as a
 # consequence of use (not counted). Absent keys = not in any record for that person.
-# Tier A = exposures, losses, strains and history (cannot be a symptom of the episode).
+# Tier A = exposures, losses, strains and history (not ordinarily read as features of the episode itself).
 # Tier B = sleep loss and undernutrition during the episode (direction unsettled).
 import json, collections
 
@@ -11,12 +11,12 @@ PERSONS = {
  'P01': dict(recs=['R01'], nohist='Y', sleep='P', undernut='P'),  # sleep: chatbot output quoted in the complaint describes him barely sleeping for days (para 30); tier B counts during-episode sleep loss however the record frames it
  'P02': dict(recs=['R02','R35'], nohist='Y', prior='P', sleep='P', rel='P', undernut='P'),
  'P03': dict(recs=['R03','R26'], nohist='Y', isol='P', phys='P'),
- 'P04': dict(recs=['R04'], nohist='I', job='P', isol='P'),
- 'P05': dict(recs=['R05'], nohist='Y', prior='B', sleep='P', othsub='P', bereave='B', job='P', isol='P', phys='P'),
- 'P06': dict(recs=['R06'], nohist='N', prior='Y', sleep='P', bereave='P', isol='P', undernut='P'),
+ 'P04': dict(recs=['R04'], nohist='I', job='P'),
+ 'P05': dict(recs=['R05'], nohist='Partial', prior='B', sleep='P', othsub='P', bereave='B', job='P', isol='P', phys='P'),
+ 'P06': dict(recs=['R06'], nohist='N', prior='Y', sleep='P', bereave='P', undernut='P'),
  'P07': dict(recs=['R07'], nohist='Partial', prior='Y', sleep='P', bereave='B', phys='B', other='P'),
- 'P08': dict(recs=['R08'], nohist='S', sleep='P', isol='P'),
- 'P09': dict(recs=['R09'], nohist='N', prior='Y', alcohol='P', rel='P', isol='P'),
+ 'P08': dict(recs=['R08'], nohist='S', sleep='P'),
+ 'P09': dict(recs=['R09'], nohist='N', prior='Y', alcohol='P', rel='B'),
  'P10': dict(recs=['R10','R22'], nohist='Y', cannabis='P', alcohol='P', bereave='P', isol='P', other='P'),
  'P11': dict(recs=['R11'], nohist='Y'),
  'P12': dict(recs=['R12'], nohist='N', prior='Y', sleep='P', med='P', bereave='P', isol='P'),
@@ -28,25 +28,25 @@ PERSONS = {
  'P18': dict(recs=['R18'], nohist='Y', job='P'),
  'P19': dict(recs=['R19'], nohist='N', prior='Y', med='P'),
  'P20': dict(recs=['R20'], nohist='N', prior='Y', sleep='P', med='P'),
- 'P21': dict(recs=['R21'], nohist='Partial', prior='Y', sleep='P', stim='P', med='P', bereave='B', job='P'),
+ 'P21': dict(recs=['R21'], nohist='Partial', prior='Y', sleep='P', stim='P', med='P', bereave='B'),
  'P23': dict(recs=['R23'], nohist='Y', cannabis='P', job='P', isol='P'),
  'P24': dict(recs=['R24'], nohist='Y'),
- 'P25': dict(recs=['R25'], nohist='N', prior='Y', med='P', rel='P'),
- 'P27': dict(recs=['R27'], nohist='S', rel='B'),
+ 'P25': dict(recs=['R25'], nohist='N', prior='Y', med='P'),
+ 'P27': dict(recs=['R27'], nohist='S'),
  'P28': dict(recs=['R28'], nohist='S', rel='P'),
  'P29': dict(recs=['R29'], nohist='S'),
  'P30': dict(recs=['R30'], nohist='S'),
  'P31': dict(recs=['R31'], nohist='S'),
  'P32': dict(recs=['R32'], nohist='N', prior='Y', med='P'),
  'P33': dict(recs=['R33'], nohist='N', prior='Y', sleep='P', othsub='B', undernut='P'),
- 'P34': dict(recs=['R34'], nohist='S', prior='P', stim='P', othsub='B'),
- 'P36': dict(recs=['R36'], nohist='S', prior='P'),
- 'P37': dict(recs=['R37'], nohist='Partial', sleep='P', stim='P', alcohol='P', othsub='P', bereave='B', job='P'),
- 'P38': dict(recs=['R38'], nohist='Partial', sleep='P', cannabis='P', alcohol='P'),
- 'P39': dict(recs=['R39'], nohist='Y', prior='P', sleep='P', alcohol='B', isol='P', undernut='P', other='P'),
+ 'P34': dict(recs=['R34'], nohist='N', prior='P', stim='P', othsub='B'),
+ 'P36': dict(recs=['R36'], nohist='N', prior='P'),
+ 'P37': dict(recs=['R37'], nohist='Y', sleep='P', stim='P', alcohol='P', othsub='P', bereave='B', job='P'),
+ 'P38': dict(recs=['R38'], nohist='Y', sleep='P', cannabis='P', alcohol='P'),
+ 'P39': dict(recs=['R39'], nohist='Partial', prior='P', sleep='P', alcohol='B', isol='P', undernut='P', other='P'),
  'P40': dict(recs=['R40'], nohist='N', prior='Y', sleep='P', alcohol='B', bereave='B', phys='B'),
  'P41': dict(recs=['R41'], nohist='N', prior='Y', sleep='P', cannabis='P', rel='P', job='P'),
- 'P42': dict(recs=['R42'], nohist='Y', sleep='P'),
+ 'P42': dict(recs=['R42'], nohist='S'),
  'P43': dict(recs=['R43'], nohist='N', prior='Y', med='P'),
 }
 # nohist: Y explicit no-history line; I implicit (stable life, years without ill effect);

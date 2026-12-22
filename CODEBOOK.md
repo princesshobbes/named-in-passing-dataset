@@ -1,5 +1,7 @@
 # Codebook
 
+The unit is one document's account of one person. A feature that profiles four people yields four records, and two documents about one person yield two records that share a person key. The 43 records come from 28 documents.
+
 Every coded value carries a pinpoint (paragraph, section, or passage) in the `pinpoints` field, so any value can be checked against its source.
 
 ## Identification fields
@@ -19,7 +21,7 @@ Every coded value carries a pinpoint (paragraph, section, or passage) in the `pi
 
 | Field | Values |
 |---|---|
-| `no_history_framing` | How the record frames prior psychiatric history. `Y`: no history stated outright. `Implicit`: no history implied. `Partial`: no prior psychosis or mania, other history stated. `Silent`: silent on history. `N`: history stated. The text after the code quotes or paraphrases the passage |
+| `no_history_framing` | How the record frames prior psychiatric history. `Y`: states outright that the person had no prior history of mental illness or of the condition at issue, and gives no other psychiatric history. `Implicit`: implies no history without saying so. `Partial`: denies prior psychosis, mania, or a comparable episode and gives other psychiatric history. `Silent`: says nothing either way. `N`: history stated. The text after the code quotes or paraphrases the passage. When two records about one person differ, the person takes the more explicit code |
 | `prior_psych_in_record` | Any psychiatric history the record itself states |
 | `documented_diagnosis` | Any diagnosis the record states. The paper does not report these in its body |
 
@@ -27,7 +29,7 @@ Every coded value carries a pinpoint (paragraph, section, or passage) in the `pi
 
 Each factor field records whether the record names the factor and when. The factors are: `sleep`, `stimulant`, `cannabis`, `alcohol`, `other_substance` (other drugs and medications, including changes in psychiatric medication, which the tally counts separately), `bereavement`, `relationship_strain`, `job_financial`, `isolation_living_alone`, `physical_health`, and `other_stressor`. Undernutrition and weight loss are recorded in the field where the record names them and counted by the tally.
 
-Each value begins with `Y` (named), `Partial`, or `N` / `N in record` (not named), followed by the timing and the passage. The tally script, not the raw value, settles how each person is counted. Timing words used in the values:
+Each value begins with `Y` (named), `Partial`, or `N` / `N in record` (not named), followed by the timing and the passage. The tally script, not the raw value, settles how each person is counted. A factor is coded only when the record states it about the person. How a person is labeled (a former husband, for example) and what a reader could infer are not coded. Timing words used in the values:
 
 - **Preceding or during**: named as present before or during the episode. Counted.
 - **History**: named only as earlier history. Counted, and reported separately in the paper's Table 1.
@@ -51,4 +53,4 @@ Each value begins with `Y` (named), `Partial`, or `N` / `N in record` (not named
 
 ## Exclusions
 
-Records about minors; suicide records without delusional content (these enter only the paper's secondary tally); suits brought on behalf of third parties harmed by the person described; complaints filed without counsel; accounts that family members or friends published about another person in their own publications; speculation about public figures; rewrites that add nothing to a coded original; and passing mentions of conspiracy belief with no delusional content. Each excluded record is listed in `data/excluded_records.csv` with its reason category.
+Records about minors; suicide records without delusional content; suits brought on behalf of third parties harmed by the person described; complaints filed without counsel; accounts that family members or friends published about another person in their own publications; speculation about public figures; rewrites that add nothing to a coded original; and passing mentions of conspiracy belief with no delusional content. Each excluded record is listed in `data/excluded_records.csv` with its reason category.
